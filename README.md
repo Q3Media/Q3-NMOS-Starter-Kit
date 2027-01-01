@@ -1,6 +1,6 @@
 # Q3 NMOS Starter Kit
 
-**Build a small NMOS system on one Windows PC.** This is a guide to using the individual applications together. The combined Starter Kit is planned. There is no bundled download yet.
+**Build a small NMOS system on one Windows PC.** This is a guide to using the individual applications together. [Download the five-app collection](https://github.com/Q3Media/Q3-NMOS-Starter-Kit/releases/tag/collection-2027-01-01) or download each application separately. The collection includes PTP Watcher and the four NMOS tools. Follow the manual setup below to connect them.
 
 ## What you can practise with the separate apps
 
